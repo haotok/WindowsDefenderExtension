@@ -28,7 +28,7 @@ Report:
 At the end of the checks, a .txt report is generated to provide a detailed overview of the findings.
 User Interface:
 
-The script also offers a simplified user interface with buttons for quick access to firewall settings, Windows Defender, Windows Update, PC user management, computer management, and user account control settings.
+The script also offers a simplified user interface with buttons for quick access to firewall settings, Windows Defender, Windows Update, PC user management, computer management, and user account control settings. A dedicated launcher, `SystemSecurityQuickAccess_fr.ps1`, provides an optimized and accessible way to open these essential settings directly.
 
 How to Use:
 - Run the script with administrator privileges.
@@ -67,7 +67,7 @@ Ce script PowerShell que j'ai créé agit comme une extension pour Windows Defen
     - À la fin des vérifications, un rapport `.txt` est généré pour fournir un aperçu détaillé des résultats.
 
 - **Interface utilisateur** :
-    - Le script fournit également une interface utilisateur simplifiée avec des boutons permettant d'accéder rapidement aux options du pare-feu, à Windows Defender, à Windows Update, à la gestion des utilisateurs du PC, à la gestion de l'ordinateur et aux paramètres de contrôle de compte utilisateurs.
+    - Le script fournit également une interface utilisateur simplifiée avec des boutons permettant d'accéder rapidement aux options du pare-feu, à Windows Defender, à Windows Update, à la gestion des utilisateurs du PC, à la gestion de l'ordinateur et aux paramètres de contrôle de compte utilisateurs. Un lanceur dédié, `SystemSecurityQuickAccess_fr.ps1`, offre une interface optimisée et accessible pour ouvrir directement ces paramètres essentiels.
 
 ## Comment utiliser
 
